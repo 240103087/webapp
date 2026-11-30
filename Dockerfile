@@ -13,6 +13,7 @@ WORKDIR /app
 COPY package.json package-lock.json tsconfig.base.json ./
 COPY shared/package.json shared/
 COPY frontend/package.json frontend/
+COPY frontend-modern/package.json frontend-modern/
 COPY backend/package.json backend/
 COPY e2e/package.json e2e/
 COPY backend/prisma backend/prisma
@@ -20,6 +21,7 @@ RUN npm ci
 COPY shared shared
 COPY backend backend
 COPY frontend frontend
+COPY frontend-modern frontend-modern
 RUN npm run build
 
 # --- runtime: production dependencies, server source and the built frontend only ---
@@ -29,6 +31,7 @@ WORKDIR /app
 COPY package.json package-lock.json tsconfig.base.json ./
 COPY shared/package.json shared/
 COPY frontend/package.json frontend/
+COPY frontend-modern/package.json frontend-modern/
 COPY backend/package.json backend/
 COPY e2e/package.json e2e/
 COPY backend/prisma backend/prisma

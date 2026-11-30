@@ -11,6 +11,9 @@ through Prisma. See `_docs/plan.md` for the specification.
   Node APIs
 - `frontend/` - React + Vite app. `src/api/` is the services layer: the
   interface in `types.ts`, the mock in `mock/`, the HTTP client in `http/`
+- `frontend-modern/` - the same app with the modern look (#109), a copy of
+  `frontend/` kept beside it for comparison; `npm run dev:modern`. Its look
+  is in `_docs/design-system-modern.md`. A fix to a page goes into both
 - `backend/` - Express API. `src/store/` holds the `Store` interface and
   its two implementations (memory, Prisma). Routes never touch Prisma
   directly. `DATABASE_URL` picks SQLite (`file:`) or Postgres
@@ -44,6 +47,7 @@ Read only what the task needs:
 - `_docs/team/pm.md`, `_docs/team/software-engineer.md`,
   `_docs/team/qa-engineer.md` - the three roles
 - `_docs/design-system.md` - read before touching any screen
+  (`_docs/design-system-modern.md` for `frontend-modern/`)
 - `_docs/testing-guidelines.md` - read before writing tests
 - `_docs/plan.md` - the spec; `_docs/stack.md` - why this stack
 
@@ -52,6 +56,7 @@ Read only what the task needs:
 - `npm install` - install every workspace
 - `npm run dev` - backend on :8787 and frontend on :5173 together
 - `npm run dev:mock` - frontend only, with the mock service
+- `npm run dev:modern`, `npm run dev:modern:mock` - the same for `frontend-modern/` on :5174
 - `npm test` - every unit and API test in every workspace, once
 - `npm test -w backend` - one workspace; `npx vitest run path/to/file`
   inside a workspace - one file
