@@ -40,7 +40,7 @@ RUN npm ci --omit=dev && npm cache clean --force
 COPY shared/src shared/src
 COPY backend/src backend/src
 COPY backend/tsconfig.json backend/
-COPY --from=build /app/frontend/dist frontend/dist
+COPY --from=build /app/frontend-modern/dist frontend-modern/dist
 # The demo media the seed copies into an empty database
 COPY frontend/public/demo frontend/public/demo
 
@@ -54,7 +54,7 @@ ENV NODE_ENV=production \
     PORT=8787 \
     DATABASE_URL=file:/data/moveeasy.db \
     UPLOAD_DIR=/data/uploads \
-    STATIC_DIR=frontend/dist
+    STATIC_DIR=frontend-modern/dist
 VOLUME ["/data"]
 EXPOSE 8787
 HEALTHCHECK --interval=15s --timeout=5s --start-period=60s --retries=5 \

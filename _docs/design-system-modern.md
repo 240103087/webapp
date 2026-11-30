@@ -2,8 +2,8 @@
 
 A second look for MoveEasy, built next to the scrapbook one (#109) so the
 two can be compared. It lives in `frontend-modern/`, a copy of `frontend/`
-with the same pages, services layer and tests. `frontend/` and production
-are unchanged; `_docs/design-system.md` still describes them.
+with the same pages, services layer and tests, and it is what production
+serves. `frontend/` is kept unchanged; `_docs/design-system.md` describes it.
 
 Prototype: https://claude.ai/artifact/S9XAJhpGLBnhjpjv4MKmWT
 
@@ -59,6 +59,9 @@ The dressing lives in `src/styles/modern.css`, loaded last (it replaces
   icon, or the cover photo
 - **Log in / sign up**: split screen from 960px, a dark hero panel with the
   illustration on a white tile and the headline; the form on the right
+- **Production**: since PR #110 the server (`npm start`, Dockerfile) serves
+  `frontend-modern/dist`. To go back, point `STATIC_DIR` and the Dockerfile
+  copy at `frontend/dist` again
 - **Public page**: Space Grotesk title, box number on a dark block, solid
   rounded FRAGILE banner, contents and reply form on translucent white
   cards. The six themes are unchanged

@@ -12,7 +12,8 @@ through Prisma. See `_docs/plan.md` for the specification.
 - `frontend/` - React + Vite app. `src/api/` is the services layer: the
   interface in `types.ts`, the mock in `mock/`, the HTTP client in `http/`
 - `frontend-modern/` - the same app with the modern look (#109), a copy of
-  `frontend/` kept beside it for comparison; `npm run dev:modern`. Its look
+  `frontend/` kept beside it for comparison; `npm run dev:modern`. This is
+  what `npm start` and the Docker image serve. Its look
   is in `_docs/design-system-modern.md`. A fix to a page goes into both
 - `backend/` - Express API. `src/store/` holds the `Store` interface and
   its two implementations (memory, Prisma). Routes never touch Prisma

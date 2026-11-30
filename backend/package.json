@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch --import ./src/telemetry/instrumentation.ts src/server.ts",
-    "start": "STATIC_DIR=frontend/dist tsx --import ./src/telemetry/instrumentation.ts src/server.ts",
+    "start": "STATIC_DIR=frontend-modern/dist tsx --import ./src/telemetry/instrumentation.ts src/server.ts",
     "build": "tsc -p tsconfig.json",
     "test": "vitest run && TEST_STORE=prisma vitest run",
     "db:migrate": "tsx src/db-cli.ts migrate",
