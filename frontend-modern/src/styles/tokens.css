@@ -1,0 +1,32 @@
+:root {
+  /* Modern look (#109): neutral ground, white cards, indigo accent. Names kept from the scrapbook tokens
+     so every stylesheet keeps working; see _docs/design-system-modern.md */
+  --ground: #f4f4f6;
+  --surface: #ffffff;
+  --ink: #0e0f13;
+  --ink-muted: #5b5f6b;
+  --line: #e6e6ec;
+  --line-strong: #d6d6de;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-ink: #4338ca;
+  --accent-tint: #eeedfd;
+  --danger: #b42318;
+  --danger-bg: #fdecea;
+  --fragile: #c2410c;
+  --kraft: #f1e7d4;
+  --kraft-tint: #f1e7d4;
+  --kraft-ink: #6b4a17;
+  --teal: #1c6b4a;
+  --teal-tint: #dcf0e5;
+  --danger-tint: #ffe4da;
+  --gift-ink: #a8321e;
+  --focus: #4f46e5;
+  --tape: transparent;
+  --shadow: 0 1px 2px rgba(14, 15, 19, 0.04), 0 12px 32px -12px rgba(14, 15, 19, 0.18);
+  --radius: 16px;
+  --radius-sm: 12px;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
